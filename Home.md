@@ -1,3 +1,4 @@
-#AVEBGER MALO
+###AVEBGER MALO
 
-Bienvenido a la WIKi Aveger
+1.-Bienvenido a la WIKi Aveger
+2.-npm iNSTALL
