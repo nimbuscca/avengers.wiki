@@ -1,4 +1,10 @@
-###AVEBGER MALO
+### AVANGER MALO
 
 1.-Bienvenido a la WIKi Aveger
-2.-npm iNSTALL
+
+
+### INSTALL
+
+INSTALACION
+[INSTALACION](INSTALACION)
+
